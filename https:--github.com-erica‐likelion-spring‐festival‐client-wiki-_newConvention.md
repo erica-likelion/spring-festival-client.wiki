@@ -110,7 +110,7 @@ rename: 파일, 폴더명 수정
  */
 ```
 ### 📌 주요 태그 정리
-<div class="overflow-x-auto contain-inline-size">
+
 |태그 | 설명 | 예시|
 |-- | -- | --|
 |@param | 함수 인자 설명 | @param {string} name - 사용자 이름|
@@ -121,4 +121,4 @@ rename: 파일, 폴더명 수정
 |@deprecated | 사용 중단 경고 | @deprecated 이 함수는 v2부터 제거 예정|
 |@async | 비동기 함수임을 명시 | @async|
 |@throws | 예외 발생 설명 | @throws {Error} - 요청 실패 시|
-</div>
+
