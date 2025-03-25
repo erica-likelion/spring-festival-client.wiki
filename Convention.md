@@ -111,14 +111,14 @@ rename: 파일, 폴더명 수정
 ```
 ### 📌 주요 태그 정리
 <div class="overflow-x-auto contain-inline-size">
-태그 | 설명 | 예시
--- | -- | --
-@param | 함수 인자 설명 | @param {string} name - 사용자 이름
-@returns / @return | 반환값 설명 | @returns {number} - 계산된 결과
-@typedef | 커스텀 타입 정의 | @typedef {Object} User
-@property | 타입 내 속성 설명 | @property {string} name
-@example | 사용 예시 | @example \n getUser('kim')
-@deprecated | 사용 중단 경고 | @deprecated 이 함수는 v2부터 제거 예정
-@async | 비동기 함수임을 명시 | @async
-@throws | 예외 발생 설명 | @throws {Error} - 요청 실패 시
+|태그 | 설명 | 예시|
+|-- | -- | --|
+|@param | 함수 인자 설명 | @param {string} name - 사용자 이름|
+|@returns / @return | 반환값 설명 | @returns {number} - 계산된 결과|
+|@typedef | 커스텀 타입 정의 | @typedef {Object} User|
+|@property | 타입 내 속성 설명 | @property {string} name|
+|@example | 사용 예시 | @example \n getUser('kim')|
+|@deprecated | 사용 중단 경고 | @deprecated 이 함수는 v2부터 제거 예정|
+|@async | 비동기 함수임을 명시 | @async|
+|@throws | 예외 발생 설명 | @throws {Error} - 요청 실패 시|
 </div>
