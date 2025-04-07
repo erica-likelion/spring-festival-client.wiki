@@ -79,7 +79,6 @@ src/
 - 각 페이지에서 사용될 이미지, 폰트 등의 정적 파일 관리
 
 <br>
-
 ### `components/`
 
 **역할**
@@ -102,7 +101,8 @@ export function Navbar() {
 ```
 
 <br>
-### `features/notification/components/...`, `features/notification/types/...`
+
+### `features/`
 
 **역할**
 - 독립적이고 기능
@@ -110,6 +110,7 @@ export function Navbar() {
 - 각 파일은 세그먼트(폴더)를 통해 관리 `/types/...`, `/components/...`
 
 <br>
+
 ### `pages/`
 
 **역할**
