@@ -102,7 +102,14 @@ export function Navbar() {
 ```
 
 <br>
+### `features/notification/components/...`, `features/notification/types/...`
 
+**역할**
+- 독립적이고 기능
+- 기능과 관련된 UI, 타입, 훅 등
+- 각 파일은 세그먼트(폴더)를 통해 관리 `/types/...`, `/components/...`
+
+<br>
 ### `pages/`
 
 **역할**
