@@ -205,7 +205,24 @@ export interface IUser {
 
 **역할**
 - 개발자가 사용하는 API 통신 규정을 관리
-- fetch/axios 기능 함수 및 상태 개발자의 로지크 유지
+- fetch/axios 기능 함수 및 상태 개발자의 로직 유지
+
+<br>
+<br>
+
+### `styles/`
+
+**역할**
+- 테마 파일(color, text-size...)
+- 글로벌 스타일
+
+<br>
+<br>
+
+### `layout/`
+
+**역할**
+- Header, Nav 등이 포함된 네비게이션 바 등이 포함된 레이아웃 관련 파일
 
 <br>
 <br>
