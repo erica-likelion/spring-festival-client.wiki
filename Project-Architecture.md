@@ -21,6 +21,8 @@ src/
 ├── types/             # 타입 정의
 ├── constants/         # 상수값들
 ├── services/          # API 통신 모듈
+├── styles/            # 글로벌 스타일, 테마 등
+├── layout/            # layout
 └── index.tsx          # 루트 앱 컴포넌트
 
 ```
